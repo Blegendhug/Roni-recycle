@@ -1,0 +1,16 @@
+RONI RECYCLE — APLIKASI WEB INSTALLABLE
+
+CARA PAKAI:
+1. Upload SELURUH isi folder/ZIP ini ke root hosting HTTPS (misalnya GitHub Pages).
+2. Pastikan file index.html berada di root dan bernama index.html.
+3. Buka alamat website melalui Chrome Android.
+4. Tekan menu ⋮ Chrome > Tambahkan ke layar utama / Install aplikasi.
+
+DATA:
+- Data aplikasi disimpan di penyimpanan browser/perangkat.
+- Data tidak otomatis tersinkron ke cloud.
+- Gunakan menu Backup data > Unduh backup data secara berkala.
+- Untuk pindah perangkat, gunakan Impor backup dengan file JSON.
+- Jangan hapus data situs/browser sebelum membuat backup.
+
+Aplikasi memerlukan HTTPS agar Service Worker/offline dan instalasi PWA berfungsi.
